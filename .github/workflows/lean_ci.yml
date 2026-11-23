@@ -1,0 +1,29 @@
+name: Lean 4 CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  build-standard:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: standard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: standard
+
+  build-mathlib:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mathlib
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: mathlib

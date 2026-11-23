@@ -1,0 +1,10 @@
+name = "sakusaku_lean"
+version = "0.1.0"
+defaultTargets = ["SakusakuLean", "hello_lean"]
+
+[[lean_lib]]
+name = "SakusakuLean"
+
+[[lean_exe]]
+name = "hello_lean"
+root = "Main"
