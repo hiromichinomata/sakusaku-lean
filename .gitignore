@@ -1,5 +1,4 @@
 /.lake
 /standard/.lake
 /mathlib/.lake
-lake-manifest.json
 .DS_Store
