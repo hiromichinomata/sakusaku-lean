@@ -1,6 +1,6 @@
 namespace Ch07
 
--- 第7章 検証用コード（構造体と代数的データ型）
+-- 第7章 サンプルコード（構造体と代数的データ型）
 structure User where
   name : String
   age : Nat

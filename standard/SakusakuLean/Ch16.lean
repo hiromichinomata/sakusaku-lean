@@ -1,6 +1,6 @@
 namespace Ch16
 
--- 第16章 検証用コード（型クラスとインスタンス）
+-- 第16章 サンプルコード（型クラスとインスタンス）
 class Describable (α : Type) where
   describe : α → String
 

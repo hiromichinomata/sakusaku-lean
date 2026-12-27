@@ -1,6 +1,6 @@
 namespace Ch12
 
--- 第12章 検証用コード（論理演算と量化子の証明）
+-- 第12章 サンプルコード（論理演算と量化子の証明）
 theorem and_comm_tactic (P Q : Prop) : P ∧ Q → Q ∧ P := by
   intro h
   cases h with

@@ -2,7 +2,7 @@ import Mathlib.Tactic
 
 namespace Ch19
 
--- 第19章 Mathlib 検証用コード
+-- 第19章 Mathlib サンプルコード
 
 theorem poly_example (a b : ℤ) : (a + b) ^ 2 = a ^ 2 + 2 * a * b + b ^ 2 := by
   ring

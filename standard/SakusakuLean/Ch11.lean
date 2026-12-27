@@ -1,6 +1,6 @@
 namespace Ch11
 
--- 第11章 検証用コード（タクティク証明と等式の書き換え）
+-- 第11章 サンプルコード（タクティク証明と等式の書き換え）
 theorem eq_rfl_example (n : Nat) : n + 0 = n := by
   rfl
 

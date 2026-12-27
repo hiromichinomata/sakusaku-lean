@@ -1,6 +1,6 @@
 namespace Ch14
 
--- 第14章 検証用コード（標準タクティクで証明を自動化する）
+-- 第14章 サンプルコード（標準タクティクで証明を自動化する）
 def doubleNat (n : Nat) : Nat := n + n
 
 @[simp] theorem doubleNat_def (n : Nat) : doubleNat n = n + n := rfl

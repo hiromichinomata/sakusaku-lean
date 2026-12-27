@@ -1,6 +1,6 @@
 namespace Ch18
 
--- 第18章 検証用コード（依存型と証明付きデータ）
+-- 第18章 サンプルコード（依存型と証明付きデータ）
 -- 依存関数（Π型）
 def makeZeros (n : Nat) : List Nat := List.replicate n 0
 

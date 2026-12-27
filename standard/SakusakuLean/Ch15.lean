@@ -1,6 +1,6 @@
 namespace Ch15
 
--- 第15章 検証用コード（構造化された証明を書く）
+-- 第15章 サンプルコード（構造化された証明を書く）
 theorem have_example (a b c : Nat) (h1 : a ≤ b) (h2 : b ≤ c) : a + 1 ≤ c + 1 := by
   have h_ac : a ≤ c := Nat.le_trans h1 h2
   omega

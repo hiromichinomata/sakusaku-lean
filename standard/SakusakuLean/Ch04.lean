@@ -1,6 +1,6 @@
 namespace Ch04
 
--- 第4章 検証用コード（型システムと多相型）
+-- 第4章 サンプルコード（型システムと多相型）
 #check (10 : Nat)
 #check (-10 : Int)
 #check (fun n : Nat => n + 1)

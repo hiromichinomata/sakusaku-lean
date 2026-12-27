@@ -1,6 +1,6 @@
 namespace Ch23
 
--- 第23章 検証用コード（不変条件を守った二分探索木）
+-- 第23章 サンプルコード（不変条件を守った二分探索木）
 inductive BSTree where
   | leaf
   | node (l : BSTree) (v : Nat) (r : BSTree)

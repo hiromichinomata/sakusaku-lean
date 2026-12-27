@@ -1,6 +1,6 @@
 namespace Ch13
 
--- 第13章 検証用コード（数学的帰納法）
+-- 第13章 サンプルコード（数学的帰納法）
 theorem zero_add_nat (n : Nat) : 0 + n = n := by
   induction n with
   | zero => rfl

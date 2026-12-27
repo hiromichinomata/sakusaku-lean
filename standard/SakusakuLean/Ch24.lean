@@ -1,6 +1,6 @@
 namespace Ch24
 
--- 第24章 検証用コード（状態機械とゲームロジック：三目並べ）
+-- 第24章 サンプルコード（状態機械とゲームロジック：三目並べ）
 inductive Player where
   | X | O
   deriving BEq, DecidableEq, Repr

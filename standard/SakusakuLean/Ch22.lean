@@ -1,6 +1,6 @@
 namespace Ch22
 
--- 第22章 検証用コード（挿入ソートの正当性証明：Mathlib なしで完結！）
+-- 第22章 サンプルコード（挿入ソートの正当性証明：Mathlib なしで完結！）
 def insertSorted (x : Nat) : List Nat → List Nat
   | [] => [x]
   | y :: ys => if x ≤ y then x :: y :: ys else y :: insertSorted x ys

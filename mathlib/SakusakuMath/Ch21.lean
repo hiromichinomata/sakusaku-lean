@@ -6,7 +6,7 @@ import Mathlib.Tactic
 
 namespace Ch21
 
--- 第21章 集合・写像・代数構造と実数列の入口 検証用コード
+-- 第21章 集合・写像・代数構造と実数列の入口 サンプルコード
 
 -- 集合の等式
 theorem set_inter_comm {α : Type} (s t : Set α) : s ∩ t = t ∩ s := by

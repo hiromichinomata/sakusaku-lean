@@ -1,6 +1,6 @@
 namespace Ch17
 
--- 第17章 検証用コード（Functor・Monad・do 記法）
+-- 第17章 サンプルコード（Functor・Monad・do 記法）
 #eval (· + 10) <$> some 5
 #eval (· + 10) <$> (none : Option Nat)
 

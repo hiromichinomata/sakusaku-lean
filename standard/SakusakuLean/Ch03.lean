@@ -1,6 +1,6 @@
 namespace Ch03
 
--- 第3章 検証用コード
+-- 第3章 サンプルコード
 #check (42 : Nat)
 #check (-5 : Int)
 #check (true : Bool)

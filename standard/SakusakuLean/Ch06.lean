@@ -1,6 +1,6 @@
 namespace Ch06
 
--- 第6章 検証用コード（条件分岐とパターンマッチ）
+-- 第6章 サンプルコード（条件分岐とパターンマッチ）
 def classify (n : Int) : String :=
   if n > 0 then "正"
   else if n < 0 then "負"

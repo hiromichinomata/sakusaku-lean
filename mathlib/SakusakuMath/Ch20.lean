@@ -4,7 +4,7 @@ import Mathlib.Tactic
 
 namespace Ch20
 
--- 第20章 数論と離散数学 検証用コード
+-- 第20章 数論と離散数学 サンプルコード
 
 theorem even_add_even (a b : ℕ) (ha : Even a) (hb : Even b) : Even (a + b) := by
   rcases ha with ⟨k, rfl⟩

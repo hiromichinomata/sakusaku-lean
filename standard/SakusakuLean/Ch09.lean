@@ -1,6 +1,6 @@
 namespace Ch09
 
--- 第9章 検証用コード（名前空間・モジュール・テスト）
+-- 第9章 サンプルコード（名前空間・モジュール・テスト）
 namespace Geometry
 
 structure Point where

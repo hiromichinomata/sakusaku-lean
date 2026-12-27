@@ -1,6 +1,6 @@
 namespace Ch10
 
--- 第10章 検証用コード（命題と型の関係 Curry-Howard 対応）
+-- 第10章 サンプルコード（命題と型の関係 Curry-Howard 対応）
 #check (1 + 1 = 2)
 #check Prop
 #check Type
